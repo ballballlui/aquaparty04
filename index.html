@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>AQUA BARK 海櫞 | 最強隻揪王 (/aquaparty04)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+SC:wght@600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            abyss: '#040D1A',
+            deepsea: '#07172E',
+            oceancard: '#0C2342',
+            gold: {
+              light: '#F7E7B4',
+              DEFAULT: '#D4AF37',
+              dark: '#9E7B1C',
+            }
+          },
+          fontFamily: {
+            serifDisplay: ['"Cinzel"', '"Noto Serif TC"', '"Noto Serif SC"', 'serif'],
+            sansBody: ['"Inter"', '"Noto Sans TC"', '"Noto Sans SC"', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-glow': '0 0 24px rgba(212, 175, 55, 0.28)',
+            'gold-strong': '0 0 36px rgba(212, 175, 55, 0.48)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #040D1A;
+      color: #F8FAFC;
+      font-family: 'Inter', 'Noto Sans TC', 'Noto Sans SC', sans-serif;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+    .aqua-bg-pattern {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.14) 0%, transparent 55%),
+        radial-gradient(circle at 85% 85%, rgba(14, 58, 110, 0.35) 0%, transparent 60%),
+        linear-gradient(180deg, #040D1A 0%, #07172E 50%, #040D1A 100%);
+    }
+    .glass-gold-card {
+      background: linear-gradient(145deg, rgba(14, 37, 68, 0.85), rgba(6, 19, 38, 0.92));
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(247, 231, 180, 0.18);
+    }
+    .btn-champagne {
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #B08922 100%);
+      color: #051124;
+      font-weight: 700;
+      box-shadow: 0 4px 18px rgba(212, 175, 55, 0.35);
+      transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-champagne:active { transform: scale(0.97); }
+    .flip-reveal {
+      animation: cardReveal 0.38s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    }
+    @keyframes cardReveal {
+      0% { opacity: 0; transform: perspective(900px) rotateY(-30deg) scale(0.96); }
+      100% { opacity: 1; transform: perspective(900px) rotateY(0deg) scale(1); }
+    }
+    @keyframes shakeHit {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-7px); }
+      75% { transform: translateX(7px); }
+    }
+    .shake-hit { animation: shakeHit 0.25s ease-in-out 2; }
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: #040D1A; }
+    ::-webkit-scrollbar-thumb { background: rgba(212, 175, 55, 0.4); border-radius: 9999px; }
+  </style>
+</head>
+<body class="aqua-bg-pattern min-h-screen flex flex-col justify-between selection:bg-gold selection:text-abyss">
+
+  <!-- 背景水波紋裝飾 -->
+  <div class="fixed inset-0 pointer-events-none opacity-20 z-0 overflow-hidden">
+    <svg class="w-full h-full" viewBox="0 0 800 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="400" cy="240" r="280" stroke="#D4AF37" stroke-width="0.8" stroke-dasharray="6 6"/>
+      <circle cx="400" cy="240" r="380" stroke="#D4AF37" stroke-width="0.5"/>
+      <circle cx="400" cy="240" r="490" stroke="#D4AF37" stroke-width="0.4" stroke-dasharray="3 9"/>
+      <path d="M-50 920 Q 200 860 400 920 T 850 920" stroke="#D4AF37" stroke-width="0.7"/>
+      <path d="M-50 960 Q 200 900 400 960 T 850 960" stroke="#D4AF37" stroke-width="0.5"/>
+    </svg>
+  </div>
+
+  <!-- 置頂導覽列 -->
+  <header class="sticky top-0 z-40 bg-abyss/90 backdrop-blur-md border-b border-gold/25 px-3 py-2.5">
+    <div class="max-w-2xl mx-auto flex items-center justify-between gap-1.5">
+      <div class="flex items-center gap-1.5">
+        <a href="https://www.aqua-bark.com" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1 text-xs text-gold-light hover:text-gold transition px-2.5 py-1.5 rounded-full border border-gold/30 bg-deepsea/80">
+          <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18"/>
+          </svg>
+          <span data-i18n="backHome">官網</span>
+        </a>
+        <button onclick="openRulesModal()"
+                class="inline-flex items-center gap-1 text-xs text-gold hover:bg-gold/20 transition px-2.5 py-1.5 rounded-full border border-gold/45 bg-gold/10 font-medium">
+          <span>📖</span>
+          <span data-i18n="rulesBtn">玩法說明</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <span class="font-serifDisplay text-xs sm:text-sm tracking-[0.18em] text-gold font-bold">AQUA BARK 海櫞</span>
+        <span id="routeBadge" class="text-[10px] tracking-widest text-gold-light/60 font-mono">/aquaparty04</span>
+      </div>
+
+      <div class="flex items-center gap-1.5">
+        <div class="flex rounded-full bg-deepsea border border-gold/30 p-0.5 text-[11px] font-medium">
+          <button onclick="setLanguage('tc')" id="lang-tc" class="px-2 py-1 rounded-full transition">繁</button>
+          <button onclick="setLanguage('sc')" id="lang-sc" class="px-2 py-1 rounded-full transition">简</button>
+          <button onclick="setLanguage('en')" id="lang-en" class="px-2 py-1 rounded-full transition">EN</button>
+        </div>
+        <button onclick="toggleSound()" id="soundBtn" aria-label="Toggle Sound"
+                class="p-1.5 rounded-full border border-gold/30 bg-deepsea text-gold-light hover:text-gold">
+          <svg id="iconSoundOn" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"/>
+          </svg>
+          <svg id="iconSoundOff" class="w-4 h-4 hidden text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 獨立玩法說明頁面 (Modal Overlay) ==================== -->
+  <div id="rulesModal" class="hidden fixed inset-0 z-50 bg-abyss/95 backdrop-blur-lg overflow-y-auto px-4 py-6">
+    <div class="max-w-2xl mx-auto space-y-4">
+      <div class="flex items-center justify-between border-b border-gold/30 pb-3">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">⚔️</span>
+          <h2 id="rulesTitleEl" class="font-serifDisplay text-xl font-bold text-gold-light">《最強隻揪王》玩法說明</h2>
+        </div>
+        <button onclick="closeRulesModal()" class="px-3 py-1.5 rounded-full border border-gold/40 bg-deepsea text-gold-light text-xs font-bold hover:bg-gold/20">
+          ✕ <span data-i18n="closeRulesBtn">返回</span>
+        </button>
+      </div>
+
+      <!-- 玩法說明頁內切換分頁：總覽與賽制 / 五大1v1小遊戲詳解 -->
+      <div class="flex gap-2">
+        <button onclick="switchRulesTab('overview')" id="rulesTab-overview"
+                class="flex-1 py-2 rounded-xl text-xs font-bold border border-gold bg-gold/20 text-gold-light" data-i18n="rulesTabOverview">
+          1v1 賽制總覽（5局3勝）
+        </button>
+        <button onclick="switchRulesTab('games')" id="rulesTab-games"
+                class="flex-1 py-2 rounded-xl text-xs font-bold border border-gold/30 bg-deepsea/70 text-slate-300" data-i18n="rulesTabGames">
+          五大對決項目詳解
+        </button>
+      </div>
+
+      <div id="rulesContentArea" class="glass-gold-card rounded-2xl p-5 space-y-4 text-sm text-slate-200 leading-relaxed">
+        <!-- 由 JS 動態填充 -->
+      </div>
+
+      <button onclick="closeRulesModal()" class="btn-champagne w-full py-3.5 rounded-2xl text-base tracking-wider">
+        <span data-i18n="gotItBtn">明白！準備隻揪</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- 主內容區 -->
+  <main class="relative z-10 flex-1 w-full max-w-2xl mx-auto px-4 py-5 flex flex-col">
+
+    <!-- 標題徽章 -->
+    <div class="text-center mb-5">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/40 bg-gold/10 text-gold-light text-xs tracking-widest mb-2">
+        <span>CARD 04</span>
+        <span>•</span>
+        <span>1V1 SHOWDOWN • BEST OF 5</span>
+      </div>
+      <h1 id="mainGameTitle" class="font-serifDisplay text-2xl sm:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold-light via-gold to-gold-light tracking-wide">
+        最強隻揪王
+      </h1>
+      <p class="text-xs text-slate-300/80 mt-1" data-i18n="gameSubtitle">
+        1v1 貼身對決・5 局 3 勝制，五款極限心理與反應挑戰！
+      </p>
+    </div>
+
+    <!-- ==================== 畫面一：1v1 開局與遊戲選擇 ==================== -->
+    <section id="setupScreen" class="space-y-4">
+
+      <!-- 玩家 A vs 玩家 B 名稱設定 -->
+      <div class="glass-gold-card rounded-2xl p-4 sm:p-5">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-gold-light text-sm sm:text-base" data-i18n="playersSetupTitle">1v1 參戰雙方</h2>
+          <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-gold/15 border border-gold/40 text-gold-light" data-i18n="bo5Badge">
+            5 局 3 勝
+          </span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-[11px] text-gold-light/80 mb-1" data-i18n="playerALabel">玩家 A（左／上／A鍵）</label>
+            <input id="inputPlayerA" type="text" maxlength="14" value="玩家 A"
+                   class="w-full px-3.5 py-2.5 rounded-xl bg-abyss/85 border border-gold/35 text-sm font-bold text-white focus:outline-none focus:border-gold">
+          </div>
+          <div>
+            <label class="block text-[11px] text-gold-light/80 mb-1" data-i18n="playerBLabel">玩家 B（右／下／L鍵）</label>
+            <input id="inputPlayerB" type="text" maxlength="14" value="玩家 B"
+                   class="w-full px-3.5 py-2.5 rounded-xl bg-abyss/85 border border-gold/35 text-sm font-bold text-white focus:outline-none focus:border-gold">
+          </div>
+        </div>
+      </div>
+
+      <!-- 選擇 5 個 1v1 遊戲之一 -->
+      <div class="glass-gold-card rounded-2xl p-4 sm:p-5">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-gold-light text-sm sm:text-base" data-i18n="selectGameTitle">選擇挑戰項目（5 選 1）</h2>
+          <span class="text-xs text-slate-400" data-i18n="ctrlHintBadge">支援鍵盤 & 觸控雙人同屏</span>
+        </div>
+
+        <div id="gameSelectGrid" class="grid grid-cols-1 gap-2.5">
+          <!-- 由 JS 渲染 5 款 1v1 遊戲卡片 -->
+        </div>
+      </div>
+
+      <button onclick="startMatch()" class="btn-champagne w-full py-4 rounded-2xl text-base sm:text-lg tracking-wider shadow-gold-strong">
+        ⚔️ <span data-i18n="startMatchBtn">開始 1v1 對決（5 局 3 勝）</span>
+      </button>
+    </section>
+
+    <!-- ==================== 畫面二：1v1 對戰舞台 ==================== -->
+    <section id="arenaScreen" class="hidden flex-1 flex flex-col justify-between space-y-3">
+
+      <!-- 頂部賽制計分板（5局3勝） -->
+      <div class="glass-gold-card rounded-2xl p-3.5">
+        <div class="flex items-center justify-between text-xs mb-2">
+          <span id="arenaGameTitle" class="font-bold text-gold-light">🚦 紅綠燈拔河</span>
+          <div class="flex items-center gap-2">
+            <span id="roundCounterBadge" class="font-mono text-slate-300">第 1 局 / 最多 5 局</span>
+            <button onclick="returnToSetup()" class="text-gold-light/80 hover:text-gold underline underline-offset-2" data-i18n="changeGameBtn">換遊戲</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 items-center text-center bg-abyss/75 rounded-xl py-2.5 px-2 border border-gold/25">
+          <div>
+            <div id="hudNameA" class="text-xs font-bold text-sky-300 truncate">玩家 A</div>
+            <div id="hudWinsA" class="font-mono text-2xl font-extrabold text-gold">0</div>
+            <div class="text-[10px] text-slate-400" data-i18n="winsLabel">勝場</div>
+          </div>
+          <div class="flex flex-col items-center justify-center">
+            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-gold/20 border border-gold/40 text-gold-light">BO5 • 3 WIN</span>
+            <span id="subRoundStatus" class="text-[11px] text-slate-300 mt-1">準備中</span>
+          </div>
+          <div>
+            <div id="hudNameB" class="text-xs font-bold text-amber-300 truncate">玩家 B</div>
+            <div id="hudWinsB" class="font-mono text-2xl font-extrabold text-gold">0</div>
+            <div class="text-[10px] text-slate-400" data-i18n="winsLabel">勝場</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 動態遊戲舞台 -->
+      <div id="gameStage" class="glass-gold-card rounded-3xl p-4 sm:p-5 flex-1 flex flex-col justify-between min-h-[420px]">
+        <!-- 各遊戲專屬 UI 由 JS 渲染 -->
+      </div>
+
+    </section>
+
+    <!-- ==================== 畫面三：5局3勝最終冠軍畫面 ==================== -->
+    <section id="matchResultScreen" class="hidden space-y-5 flip-reveal">
+      <div class="glass-gold-card rounded-3xl p-6 text-center space-y-3 border-gold/60 shadow-gold-strong">
+        <div class="text-4xl">👑</div>
+        <h2 id="matchWinnerTitle" class="font-serifDisplay text-2xl font-extrabold text-gold-light">
+          玩家 A 奪得本場冠軍！
+        </h2>
+        <p id="matchWinnerGameTag" class="text-xs text-slate-300">紅綠燈拔河 • 5 局 3 勝制</p>
+        <div id="finalSeriesScore" class="font-mono text-3xl font-extrabold text-gold py-2">
+          3 : 1
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3">
+        <button onclick="returnToSetup()" class="py-3.5 px-4 rounded-2xl border border-gold/50 bg-deepsea text-gold-light font-bold text-sm hover:bg-gold/15 transition">
+          <span data-i18n="selectOtherGameBtn">挑選其他遊戲</span>
+        </button>
+        <button onclick="rematchSameGame()" class="btn-champagne py-3.5 px-4 rounded-2xl text-sm tracking-wider">
+          <span data-i18n="rematchBtn">再來一戰（5局3勝）</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="relative z-10 text-center py-3 px-4 border-t border-gold/15 text-[11px] text-slate-400/80">
+    <p>© 2026 AQUA BARK 海櫞 • <a href="https://www.aqua-bark.com" target="_blank" class="text-gold-light hover:underline">www.aqua-bark.com</a></p>
+  </footer>
+
+  <script>
+    // 路由徽章初始化
+    (function initRoute() {
+      const path = window.location.pathname;
+      document.getElementById('routeBadge').textContent = (path && path.includes('aquaparty04')) ? path : '/aquaparty04';
+    })();
+
+    // 全域狀態
+    const state = {
+      lang: 'tc',
+      sound: true,
+      rulesTab: 'overview',
+      selectedGame: 'tug', // 'tug' | 'feint' | 'cowboy' | 'bomb' | 'cliff'
+      playerA: '玩家 A',
+      playerB: '玩家 B',
+      winsA: 0,
+      winsB: 0,
+      roundNum: 1,
+      maxRounds: 5,
+      winsNeeded: 3,
+      roundEnded: false,
+      activeTimers: [],
+      activeIntervals: [],
+      activeRaf: null
+    };
+
+    const GAMES_META = [
+      {
+        id: 'tug',
+        icon: '🚦',
+        tc: { name: '1. 紅綠燈拔河', tag: '專注力 × 煞車反應', keys: 'A 鍵 / L 鍵 或 上下點擊' },
+        sc: { name: '1. 红绿灯拔河', tag: '专注力 × 刹车反应', keys: 'A 键 / L 键 或 上下点击' },
+        en: { name: '1. Red Light Tug-of-War', tag: 'Focus × Instant Brake', keys: 'Key A / Key L or Top/Bottom Tap' }
+      },
+      {
+        id: 'feint',
+        icon: '🎭',
+        tc: { name: '2. 假動作陷阱', tag: '心理戰 × 反射神經', keys: 'A/S 攻假 • K/L 假攻' },
+        sc: { name: '2. 假动作陷阱', tag: '心理战 × 反射神经', keys: 'A/S 攻假 • K/L 假攻' },
+        en: { name: '2. Feint Trap Duel', tag: 'Mind Games × Reflexes', keys: 'A/S (A) • K/L (B) or Tap Buttons' }
+      },
+      {
+        id: 'cowboy',
+        icon: '🤠',
+        tc: { name: '3. 西部牛仔 0.2 秒搶', tag: '極限毫秒反應', keys: 'A 鍵 / L 鍵 或 雙邊拔槍鍵' },
+        sc: { name: '3. 西部牛仔 0.2 秒抢', tag: '极限毫秒反应', keys: 'A 键 / L 键 或 双边拔枪键' },
+        en: { name: '3. Western Cowboy 0.2s Draw', tag: 'Millisecond Reflexes', keys: 'Key A / Key L or Draw Buttons' }
+      },
+      {
+        id: 'bomb',
+        icon: '💣',
+        tc: { name: '4. 隱形炸彈傳遞', tag: '默數節奏 × 膽小鬼博弈', keys: 'A 鍵 / L 鍵 或 傳彈按鍵' },
+        sc: { name: '4. 隐形炸弹传递', tag: '默数节奏 × 胆小鬼博弈', keys: 'A 键 / L 键 或 传弹按键' },
+        en: { name: '4. Invisible Bomb Pass', tag: 'Internal Clock × Chicken Game', keys: 'Key A / Key L or Pass Buttons' }
+      },
+      {
+        id: 'cliff',
+        icon: '🏎️',
+        tc: { name: '5. 懸崖極限煞車', tag: '膽量測試 × 放開時機', keys: '按住 A / 按住 L 或 按住賽車鍵' },
+        sc: { name: '5. 悬崖极限刹车', tag: '胆量测试 × 放开时机', keys: '按住 A / 按住 L 或 按住赛车键' },
+        en: { name: '5. Cliff Edge Brake', tag: 'Nerve Test × Release Timing', keys: 'Hold A / Hold L or Hold Brake Pads' }
+      }
+    ];
+
+    const UI_TEXT = {
+      tc: {
+        title: '最強隻揪王',
+        backHome: '官網',
+        rulesBtn: '玩法說明',
+        closeRulesBtn: '返回',
+        rulesTabOverview: '1v1 賽制總覽（5局3勝）',
+        rulesTabGames: '五大對決項目詳解',
+        gotItBtn: '明白！準備隻揪',
+        gameSubtitle: '1v1 貼身對決・5 局 3 勝制，五款極限心理與反應挑戰！',
+        playersSetupTitle: '1v1 參戰雙方',
+        bo5Badge: '5 局 3 勝',
+        playerALabel: '玩家 A（左／上／A鍵）',
+        playerBLabel: '玩家 B（右／下／L鍵）',
+        defaultA: '玩家 A',
+        defaultB: '玩家 B',
+        selectGameTitle: '選擇挑戰項目（5 選 1）',
+        ctrlHintBadge: '支援鍵盤 & 觸控雙人同屏',
+        startMatchBtn: '開始 1v1 對決（5 局 3 勝）',
+        winsLabel: '勝場',
+        changeGameBtn: '換遊戲',
+        roundFmt: (r, max) => `第 ${r} 局 / 最多 ${max} 局`,
+        roundWinFmt: (name) => `${name} 拿下本局！`,
+        nextRoundBtn: '下一局',
+        seeChampionBtn: '查看最終冠軍',
+        selectOtherGameBtn: '挑選其他遊戲',
+        rematchBtn: '再來一戰（5局3勝）',
+        championFmt: (name) => `${name} 奪得本場冠軍！`,
+        bo5Sub: (game) => `${game} • 5 局 3 勝制`
+      },
+      sc: {
+        title: '最强单挑王',
+        backHome: '官网',
+        rulesBtn: '玩法说明',
+        closeRulesBtn: '返回',
+        rulesTabOverview: '1v1 赛制总览（5局3胜）',
+        rulesTabGames: '五大对决项目详解',
+        gotItBtn: '明白！准备单挑',
+        gameSubtitle: '1v1 贴身对决・5 局 3 胜制，五款极限心理与反应挑战！',
+        playersSetupTitle: '1v1 参战双方',
+        bo5Badge: '5 局 3 胜',
+        playerALabel: '玩家 A（左／上／A键）',
+        playerBLabel: '玩家 B（右／下／L键）',
+        defaultA: '玩家 A',
+        defaultB: '玩家 B',
+        selectGameTitle: '选择挑战项目（5 选 1）',
+        ctrlHintBadge: '支持键盘 & 触控双人同屏',
+        startMatchBtn: '开始 1v1 对决（5 局 3 胜）',
+        winsLabel: '胜场',
+        changeGameBtn: '换游戏',
+        roundFmt: (r, max) => `第 ${r} 局 / 最多 ${max} 局`,
+        roundWinFmt: (name) => `${name} 拿下本局！`,
+        nextRoundBtn: '下一局',
+        seeChampionBtn: '查看最终冠军',
+        selectOtherGameBtn: '挑选其他游戏',
+        rematchBtn: '再来一战（5局3胜）',
+        championFmt: (name) => `${name} 夺得本场冠军！`,
+        bo5Sub: (game) => `${game} • 5 局 3 胜制`
+      },
+      en: {
+        title: 'Ultimate 1v1 Showdown',
+        backHome: 'Official Site',
+        rulesBtn: 'How to Play',
+        closeRulesBtn: 'Back',
+        rulesTabOverview: '1v1 Format (Best of 5)',
+        rulesTabGames: '5 Mini-Games Guide',
+        gotItBtn: 'Got It! Let’s Battle',
+        gameSubtitle: 'Head-to-head 1v1 • Best of 5 (First to 3 wins) across 5 intense modes!',
+        playersSetupTitle: '1v1 Competitors',
+        bo5Badge: 'Best of 5',
+        playerALabel: 'Player A (Left / Top / Key A)',
+        playerBLabel: 'Player B (Right / Bottom / Key L)',
+        defaultA: 'Player A',
+        defaultB: 'Player B',
+        selectGameTitle: 'Choose Challenge (1 of 5)',
+        ctrlHintBadge: 'Keyboard & Touch Supported',
+        startMatchBtn: 'Start 1v1 Match (Best of 5)',
+        winsLabel: 'Wins',
+        changeGameBtn: 'Switch Game',
+        roundFmt: (r, max) => `Round ${r} / Max ${max}`,
+        roundWinFmt: (name) => `${name} wins the round!`,
+        nextRoundBtn: 'Next Round',
+        seeChampionBtn: 'View Champion',
+        selectOtherGameBtn: 'Choose Another Game',
+        rematchBtn: 'Rematch (Best of 5)',
+        championFmt: (name) => `${name} Wins the Match!`,
+        bo5Sub: (game) => `${game} • Best of 5 (First to 3)`
+      }
+    };
+
+    // 音效引擎
+    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    function tone(freq, type = 'sine', dur = 0.09, vol = 0.16) {
+      if (!state.sound) return;
+      try {
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + dur);
+      } catch (e) {}
+    }
+
+    function playGunshot() {
+      tone(190, 'sawtooth', 0.14, 0.28);
+      setTimeout(() => tone(95, 'square', 0.18, 0.22), 30);
+    }
+    function playExplosion() {
+      tone(110, 'sawtooth', 0.45, 0.3);
+      setTimeout(() => tone(65, 'square', 0.55, 0.28), 80);
+    }
+    function playWinSound() {
+      tone(523.25, 'triangle', 0.13, 0.2);
+      setTimeout(() => tone(659.25, 'triangle', 0.13, 0.2), 90);
+      setTimeout(() => tone(783.99, 'triangle', 0.18, 0.22), 180);
+      setTimeout(() => tone(1046.5, 'sine', 0.35, 0.25), 280);
+    }
+    function toggleSound() {
+      state.sound = !state.sound;
+      document.getElementById('iconSoundOn').classList.toggle('hidden', !state.sound);
+      document.getElementById('iconSoundOff').classList.toggle('hidden', state.sound);
+      if (state.sound) tone(660, 'sine', 0.08, 0.12);
+    }
+
+    // 定時器清理工具
+    function clearAllTimers() {
+      state.activeTimers.forEach(id => clearTimeout(id));
+      state.activeIntervals.forEach(id => clearInterval(id));
+      if (state.activeRaf) cancelAnimationFrame(state.activeRaf);
+      state.activeTimers = [];
+      state.activeIntervals = [];
+      state.activeRaf = null;
+    }
+
+    // 語言設定（支援繁體「最強隻揪王」、簡體「最强单挑王」、英文）
+    function setLanguage(lang) {
+      state.lang = lang;
+      ['tc', 'sc', 'en'].forEach(code => {
+        const btn = document.getElementById(`lang-${code}`);
+        if (code === lang) {
+          btn.classList.add('bg-gold', 'text-abyss', 'font-bold');
+          btn.classList.remove('text-slate-300');
+        } else {
+          btn.classList.remove('bg-gold', 'text-abyss', 'font-bold');
+          btn.classList.add('text-slate-300');
+        }
+      });
+
+      const d = UI_TEXT[lang];
+      document.getElementById('mainGameTitle').textContent = d.title;
+      document.title = `AQUA BARK 海櫞 | ${d.title} (/aquaparty04)`;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (d[key]) el.textContent = d[key];
+      });
+
+      const inpA = document.getElementById('inputPlayerA');
+      const inpB = document.getElementById('inputPlayerB');
+      if (/^(玩家 A|Player A)$/i.test(inpA.value.trim())) inpA.value = d.defaultA;
+      if (/^(玩家 B|Player B)$/i.test(inpB.value.trim())) inpB.value = d.defaultB;
+
+      renderGameSelectGrid();
+      if (!document.getElementById('rulesModal').classList.contains('hidden')) {
+        renderRulesContent();
+      }
+      if (!document.getElementById('arenaScreen').classList.contains('hidden')) {
+        updateMatchHud();
+      }
+    }
+
+    // 玩法說明頁面控制
+    function openRulesModal() {
+      tone(620, 'sine', 0.07, 0.12);
+      document.getElementById('rulesModal').classList.remove('hidden');
+      renderRulesContent();
+    }
+    function closeRulesModal() {
+      tone(520, 'sine', 0.07, 0.12);
+      document.getElementById('rulesModal').classList.add('hidden');
+    }
+    function switchRulesTab(tab) {
+      state.rulesTab = tab;
+      document.getElementById('rulesTab-overview').className = tab === 'overview'
+        ? 'flex-1 py-2 rounded-xl text-xs font-bold border border-gold bg-gold/20 text-gold-light'
+        : 'flex-1 py-2 rounded-xl text-xs font-bold border border-gold/30 bg-deepsea/70 text-slate-300';
+      document.getElementById('rulesTab-games').className = tab === 'games'
+        ? 'flex-1 py-2 rounded-xl text-xs font-bold border border-gold bg-gold/20 text-gold-light'
+        : 'flex-1 py-2 rounded-xl text-xs font-bold border border-gold/30 bg-deepsea/70 text-slate-300';
+      renderRulesContent();
+    }
+
+    function renderRulesContent() {
+      const box = document.getElementById('rulesContentArea');
+      const titleEl = document.getElementById('rulesTitleEl');
+      const lang = state.lang;
+
+      if (lang === 'tc') {
+        titleEl.textContent = '《最強隻揪王》玩法說明';
+        if (state.rulesTab === 'overview') {
+          box.innerHTML = `
+            <h3 class="font-bold text-gold text-base">1v1 5 局 3 勝制</h3>
+            <p>本遊戲為雙人 1v1 正面對決。開局前先輸入雙方名稱，並從 <strong>5 款對決遊戲</strong> 中挑選一項進行挑戰。</p>
+            <p>整場比賽採用 <strong>5 局 3 勝制（Best of 5）</strong>：率先拿下 <strong>3 局勝利</strong> 的玩家即奪得本場冠軍！</p>
+            <p class="text-xs text-gold-light/85 bg-abyss/70 p-3 rounded-xl border border-gold/25">💡 操作提示：同屏雙人遊玩時，可直接點擊螢幕上的專屬按鍵，亦可使用鍵盤快捷鍵（<strong>A / S</strong> 操控玩家 A，<strong>K / L</strong> 操控玩家 B）。</p>
+          `;
+        } else {
+          box.innerHTML = `
+            <div class="space-y-3">
+              <div><h4 class="font-bold text-gold">1. 紅綠燈拔河</h4><p class="text-slate-300 text-xs mt-0.5">綠燈時瘋狂連點拉繩拉向自己；號誌轉紅燈（設 0.15 秒寬限期）後若多按會犯規，繩索向對手大幅滑動甚至直接判負。</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">2. 假動作陷阱</h4><p class="text-slate-300 text-xs mt-0.5">各有「攻擊」與「假動作」鍵，率先擊中對手 3 分獲勝。被假動作騙出反應會進入 1 秒「破綻僵直」，讓對手趁虛補刀得分。</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">3. 西部牛仔 0.2 秒搶</h4><p class="text-slate-300 text-xs mt-0.5">進入 2～6 秒隨機靜默等待，畫面閃出「開火（FIRE!）」後先拔槍者勝，並顯示雙方毫秒反應（如 0.184s vs 0.212s）。「開火」前偷跑直接判負。</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">4. 隱形炸彈傳遞</h4><p class="text-slate-300 text-xs mt-0.5">炸彈計時 8～15 秒隨機引爆，倒數 2 秒後數字變「??」並隱藏滴答聲。每次推給對手有 0.6 秒冷卻鎖定；持有炸彈爆炸者判負。</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">5. 懸崖極限煞車</h4><p class="text-slate-300 text-xs mt-0.5">按住加速衝向懸崖，放開後慣性滑行停穩，每回合只有 1 次煞車機會。停得越靠近懸崖（如 0.8 cm 勝 3.5 cm）越贏，衝出懸崖直接判負。</p></div>
+            </div>
+          `;
+        }
+      } else if (lang === 'sc') {
+        titleEl.textContent = '《最强单挑王》玩法说明';
+        if (state.rulesTab === 'overview') {
+          box.innerHTML = `
+            <h3 class="font-bold text-gold text-base">1v1 5 局 3 胜制</h3>
+            <p>本游戏为双人 1v1 正面对决。开局前先输入双方名称，并从 <strong>5 款对决游戏</strong> 中挑选一项进行挑战。</p>
+            <p>整场比赛采用 <strong>5 局 3 胜制（Best of 5）</strong>：率先拿下 <strong>3 局胜利</strong> 的玩家即夺得本场冠军！</p>
+            <p class="text-xs text-gold-light/85 bg-abyss/70 p-3 rounded-xl border border-gold/25">💡 操作提示：同屏双人游玩时，可直接点击屏幕上的专属按键，亦可使用键盘快捷键（<strong>A / S</strong> 操控玩家 A，<strong>K / L</strong> 操控玩家 B）。</p>
+          `;
+        } else {
+          box.innerHTML = `
+            <div class="space-y-3">
+              <div><h4 class="font-bold text-gold">1. 红绿灯拔河</h4><p class="text-slate-300 text-xs mt-0.5">绿灯时疯狂连点拉绳拉向自己；信号转红灯（设 0.15 秒宽限期）后若多按会犯规，绳索向对手大幅滑动甚至直接判负。</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">2. 假动作陷阱</h4><p class="text-slate-300 text-xs mt-0.5">各有“攻击”与“假动作”键，率先击中对手 3 分获胜。被假动作骗出反应会进入 1 秒“破绽僵直”，让对手趁虚补刀得分。</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">3. 西部牛仔 0.2 秒抢</h4><p class="text-slate-300 text-xs mt-0.5">进入 2～6 秒随机静默等待，画面闪出“开火（FIRE!)”后先拔枪者胜，并显示双方毫秒反应（如 0.184s vs 0.212s）。“开火”前偷跑直接判负。</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">4. 隐形炸弹传递</h4><p class="text-slate-300 text-xs mt-0.5">炸弹计时 8～15 秒随机引爆，倒数 2 秒后数字变“??”并隐藏滴答声。每次推给对手有 0.6 秒冷却锁定；持有炸弹爆炸者判负。</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">5. 悬崖极限刹车</h4><p class="text-slate-300 text-xs mt-0.5">按住加速冲向悬崖，放开后惯性滑行停稳，每回合只有 1 次刹车机会。停得越靠近悬崖（如 0.8 cm 胜 3.5 cm）越赢，冲出悬崖直接判负。</p></div>
+            </div>
+          `;
+        }
+      } else {
+        titleEl.textContent = 'Ultimate 1v1 Showdown Rules';
+        if (state.rulesTab === 'overview') {
+          box.innerHTML = `
+            <h3 class="font-bold text-gold text-base">1v1 Best of 5 (First to 3 Wins)</h3>
+            <p>Enter both players' names and pick <strong>1 of 5 showdown modes</strong> to compete head-to-head.</p>
+            <p>Each match is <strong>Best of 5</strong>: the first player to win <strong>3 rounds</strong> claims the crown!</p>
+            <p class="text-xs text-gold-light/85 bg-abyss/70 p-3 rounded-xl border border-gold/25">💡 Controls: Tap on-screen pads or use keyboard keys (<strong>A / S</strong> for Player A, <strong>K / L</strong> for Player B).</p>
+          `;
+        } else {
+          box.innerHTML = `
+            <div class="space-y-3">
+              <div><h4 class="font-bold text-gold">1. Red Light Tug-of-War</h4><p class="text-slate-300 text-xs mt-0.5">Mash on Green Light to pull toward you. Tapping past the 0.15s grace window on Red Light pulls you back or loses instantly.</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">2. Feint Trap Duel</h4><p class="text-slate-300 text-xs mt-0.5">First to 3 hits wins. Falling for a feint causes a 1s stagger opening so your opponent can land a clean hit.</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">3. Western Cowboy 0.2s Draw</h4><p class="text-slate-300 text-xs mt-0.5">Wait through a random 2–6s silence. When FIRE! flashes, fastest reaction wins (e.g., 0.184s vs 0.212s). Firing early is an instant foul.</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">4. Invisible Bomb Pass</h4><p class="text-slate-300 text-xs mt-0.5">8–15s fuse; last 2s hides digits as "??" and mutes ticks. 0.6s pass cooldown. Holding the bomb at 0.0s blows you up.</p></div>
+              <div class="border-t border-gold/15 pt-2"><h4 class="font-bold text-gold">5. Cliff Edge Brake</h4><p class="text-slate-300 text-xs mt-0.5">Hold to accelerate toward the cliff and release once to coast to a stop. Closest distance to the edge wins without falling off!</p></div>
+            </div>
+          `;
+        }
+      }
+    }
+
+    // 渲染 5 款遊戲選擇卡片
+    function renderGameSelectGrid() {
+      const grid = document.getElementById('gameSelectGrid');
+      grid.innerHTML = '';
+      GAMES_META.forEach(g => {
+        const selected = state.selectedGame === g.id;
+        const info = g[state.lang];
+        const btn = document.createElement('button');
+        btn.onclick = () => {
+          state.selectedGame = g.id;
+          tone(600, 'sine', 0.06, 0.12);
+          renderGameSelectGrid();
+        };
+        btn.className = selected
+          ? 'w-full p-3.5 rounded-2xl border-2 border-gold bg-gold/20 text-left shadow-gold-glow transition flex items-center justify-between gap-3'
+          : 'w-full p-3.5 rounded-2xl border border-gold/30 bg-deepsea/75 text-left hover:border-gold/70 transition flex items-center justify-between gap-3';
+
+        btn.innerHTML = `
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="text-2xl shrink-0">${info ? g.icon : g.icon}</span>
+            <div class="min-w-0">
+              <div class="font-bold text-sm text-white truncate">${info.name}</div>
+              <div class="text-[11px] text-gold-light/85 truncate">${info.tag}</div>
+            </div>
+          </div>
+          <span class="text-[11px] font-mono text-slate-300 shrink-0 px-2 py-1 rounded-lg bg-abyss/80 border border-gold/20">${info.keys}</span>
+        `;
+        grid.appendChild(btn);
+      });
+    }
+
+    // 賽制流程控制（5局3勝）
+    function startMatch() {
+      const d = UI_TEXT[state.lang];
+      state.playerA = document.getElementById('inputPlayerA').value.trim() || d.defaultA;
+      state.playerB = document.getElementById('inputPlayerB').value.trim() || d.defaultB;
+      state.winsA = 0;
+      state.winsB = 0;
+      state.roundNum = 1;
+
+      document.getElementById('setupScreen').classList.add('hidden');
+      document.getElementById('matchResultScreen').classList.add('hidden');
+      document.getElementById('arenaScreen').classList.remove('hidden');
+
+      playWinSound();
+      startRound();
+    }
+
+    function rematchSameGame() {
+      state.winsA = 0;
+      state.winsB = 0;
+      state.roundNum = 1;
+      document.getElementById('matchResultScreen').classList.add('hidden');
+      document.getElementById('arenaScreen').classList.remove('hidden');
+      playWinSound();
+      startRound();
+    }
+
+    function returnToSetup() {
+      clearAllTimers();
+      document.getElementById('arenaScreen').classList.add('hidden');
+      document.getElementById('matchResultScreen').classList.add('hidden');
+      document.getElementById('setupScreen').classList.remove('hidden');
+    }
+
+    function updateMatchHud() {
+      const d = UI_TEXT[state.lang];
+      const meta = GAMES_META.find(g => g.id === state.selectedGame)[state.lang];
+      document.getElementById('arenaGameTitle').textContent = meta.name;
+      document.getElementById('roundCounterBadge').textContent = d.roundFmt(state.roundNum, state.maxRounds);
+      document.getElementById('hudNameA').textContent = state.playerA;
+      document.getElementById('hudNameB').textContent = state.playerB;
+      document.getElementById('hudWinsA').textContent = state.winsA;
+      document.getElementById('hudWinsB').textContent = state.winsB;
+    }
+
+    function finishRound(winnerSide, reasonText) {
+      if (state.roundEnded) return;
+      state.roundEnded = true;
+      clearAllTimers();
+
+      if (winnerSide === 'A') state.winsA += 1;
+      else state.winsB += 1;
+
+      updateMatchHud();
+      playWinSound();
+
+      const winnerName = winnerSide === 'A' ? state.playerA : state.playerB;
+      const d = UI_TEXT[state.lang];
+      const matchOver = state.winsA >= state.winsNeeded || state.winsB >= state.winsNeeded;
+
+      const stage = document.getElementById('gameStage');
+      stage.innerHTML = `
+        <div class="flex-1 flex flex-col items-center justify-center text-center space-y-4 py-6 flip-reveal">
+          <div class="text-5xl">🏅</div>
+          <div class="font-serifDisplay text-2xl font-extrabold text-gold-light">${d.roundWinFmt(winnerName)}</div>
+          <p class="text-sm text-slate-200 max-w-md">${reasonText}</p>
+          <div class="font-mono text-lg text-gold">${state.playerA} ${state.winsA} : ${state.winsB} ${state.playerB}</div>
+          <button onclick="${matchOver ? 'showMatchChampion()' : 'advanceNextRound()'}"
+                  class="btn-champagne px-8 py-3.5 rounded-2xl text-base mt-2">
+            ${matchOver ? d.seeChampionBtn : d.nextRoundBtn}
+          </button>
+        </div>
+      `;
+    }
+
+    function advanceNextRound() {
+      state.roundNum += 1;
+      startRound();
+    }
+
+    function showMatchChampion() {
+      clearAllTimers();
+      document.getElementById('arenaScreen').classList.add('hidden');
+      document.getElementById('matchResultScreen').classList.remove('hidden');
+      playWinSound();
+
+      const d = UI_TEXT[state.lang];
+      const meta = GAMES_META.find(g => g.id === state.selectedGame)[state.lang];
+      const champName = state.winsA >= state.winsNeeded ? state.playerA : state.playerB;
+      document.getElementById('matchWinnerTitle').textContent = d.championFmt(champName);
+      document.getElementById('matchWinnerGameTag').textContent = d.bo5Sub(meta.name);
+      document.getElementById('finalSeriesScore').textContent = `${state.winsA} : ${state.winsB}`;
+    }
+
+    // 統一鍵盤監聽（分派至當前遊戲）
+    let currentKeyHandler = null;
+    let currentKeyUpHandler = null;
+    function bindGameKeys(onDown, onUp = null) {
+      unbindGameKeys();
+      currentKeyHandler = (e) => {
+        if (e.repeat && state.selectedGame === 'cliff') return;
+        onDown(e.key.toLowerCase(), e);
+      };
+      currentKeyUpHandler = (e) => {
+        if (onUp) onUp(e.key.toLowerCase(), e);
+      };
+      window.addEventListener('keydown', currentKeyHandler);
+      window.addEventListener('keyup', currentKeyUpHandler);
+    }
+    function unbindGameKeys() {
+      if (currentKeyHandler) window.removeEventListener('keydown', currentKeyHandler);
+      if (currentKeyUpHandler) window.removeEventListener('keyup', currentKeyUpHandler);
+      currentKeyHandler = null;
+      currentKeyUpHandler = null;
+    }
+
+    function startRound() {
+      clearAllTimers();
+      unbindGameKeys();
+      state.roundEnded = false;
+      updateMatchHud();
+
+      if (state.selectedGame === 'tug') runTugOfWar();
+      else if (state.selectedGame === 'feint') runFeintTrap();
+      else if (state.selectedGame === 'cowboy') runWesternCowboy();
+      else if (state.selectedGame === 'bomb') runInvisibleBomb();
+      else if (state.selectedGame === 'cliff') runCliffBrake();
+    }
+
+    // =========================================================================
+    // 1. 紅綠燈拔河 (Red Light Tug-of-War)
+    // =========================================================================
+    function runTugOfWar() {
+      let ropePos = 50; // 0 = A wins, 100 = B wins; <50 pulls left (A), >50 pulls right (B)
+      let isGreen = true;
+      let redStartedAt = 0;
+      const gracePeriodMs = 150;
+
+      const stage = document.getElementById('gameStage');
+      stage.innerHTML = `
+        <div class="space-y-4">
+          <div class="text-center">
+            <div id="tugSignalBadge" class="inline-block px-5 py-2 rounded-full font-extrabold text-lg bg-emerald-500 text-abyss shadow-lg">
+              🟢 GREEN / 綠燈
+            </div>
+            <p class="text-xs text-slate-300 mt-1.5">A鍵 / 上方 拉向 ${state.playerA} • L鍵 / 下方 拉向 ${state.playerB}</p>
+          </div>
+
+          <button onclick="pullTug('A')" class="w-full py-5 rounded-2xl border-2 border-sky-400/60 bg-sky-950/60 active:bg-sky-800/80 text-sky-200 font-extrabold text-base">
+            ⬆️ ${state.playerA} (A / Tap)
+          </button>
+
+          <div class="relative h-12 rounded-2xl bg-abyss border border-gold/40 overflow-hidden flex items-center px-3">
+            <div class="w-0.5 h-full bg-gold/60 mx-auto"></div>
+            <div id="tugMarker" class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-gold border-2 border-white shadow-gold-glow flex items-center justify-center text-abyss font-extrabold text-xs transition-all duration-75" style="left: 50%">
+              ⚖️
+            </div>
+          </div>
+
+          <button onclick="pullTug('B')" class="w-full py-5 rounded-2xl border-2 border-amber-400/60 bg-amber-950/60 active:bg-amber-800/80 text-amber-200 font-extrabold text-base">
+            ⬇️ ${state.playerB} (L / Tap)
+          </button>
+        </div>
+      `;
+
+      window.pullTug = (side) => {
+        if (state.roundEnded) return;
+        if (!isGreen) {
+          const elapsedRed = performance.now() - redStartedAt;
+          if (elapsedRed > gracePeriodMs) {
+            // 紅燈逾寬限期多按：犯規！繩索向對手大幅滑動，若推到底則直接判負
+            playExplosion();
+            if (side === 'A') {
+              ropePos = Math.min(100, ropePos + 24);
+              renderMarker();
+              if (ropePos >= 100) finishRound('B', `${state.playerA} 紅燈犯規失控，${state.playerB} 獲勝！`);
+            } else {
+              ropePos = Math.max(0, ropePos - 24);
+              renderMarker();
+              if (ropePos <= 0) finishRound('A', `${state.playerB} 紅燈犯規失控，${state.playerA} 獲勝！`);
+            }
+            return;
+          }
+        }
+        tone(isGreen ? 740 : 420, 'triangle', 0.04, 0.12);
+        ropePos += (side === 'A' ? -4.5 : 4.5);
+        ropePos = Math.max(0, Math.min(100, ropePos));
+        renderMarker();
+        if (ropePos <= 4) finishRound('A', `${state.playerA} 成功把拔河標記拉到底！`);
+        else if (ropePos >= 96) finishRound('B', `${state.playerB} 成功把拔河標記拉到底！`);
+      };
+
+      function renderMarker() {
+        const m = document.getElementById('tugMarker');
+        if (m) m.style.left = `${ropePos}%`;
+      }
+
+      function scheduleSignalSwitch() {
+        if (state.roundEnded) return;
+        const delay = 900 + Math.random() * 1400;
+        const tid = setTimeout(() => {
+          if (state.roundEnded) return;
+          isGreen = !isGreen;
+          const badge = document.getElementById('tugSignalBadge');
+          if (badge) {
+            if (isGreen) {
+              badge.className = 'inline-block px-5 py-2 rounded-full font-extrabold text-lg bg-emerald-500 text-abyss shadow-lg';
+              badge.textContent = '🟢 GREEN / 綠燈';
+              tone(820, 'sine', 0.08, 0.15);
+            } else {
+              redStartedAt = performance.now();
+              badge.className = 'inline-block px-5 py-2 rounded-full font-extrabold text-lg bg-rose-600 text-white shadow-lg';
+              badge.textContent = '🔴 RED / 紅燈（停手！）';
+              tone(240, 'sawtooth', 0.16, 0.2);
+            }
+          }
+          scheduleSignalSwitch();
+        }, delay);
+        state.activeTimers.push(tid);
+      }
+
+      bindGameKeys((k) => {
+        if (k === 'a') window.pullTug('A');
+        if (k === 'l') window.pullTug('B');
+      });
+
+      scheduleSignalSwitch();
+    }
+
+    // =========================================================================
+    // 2. 假動作陷阱 (Feint Trap Duel)
+    // =========================================================================
+    function runFeintTrap() {
+      let scoreA = 0, scoreB = 0;
+      const targetHits = 3;
+      let stunA = false, stunB = false;
+      let feintActiveA = false, feintActiveB = false;
+
+      const stage = document.getElementById('gameStage');
+      renderFeintUi('心理對峙中… 假動作會讓對手陷入 1 秒僵直！');
+
+      function renderFeintUi(statusMsg) {
+        stage.innerHTML = `
+          <div class="space-y-4">
+            <div class="text-center">
+              <div class="text-lg font-extrabold text-gold">${scoreA} : ${scoreB} <span class="text-xs text-slate-400">(先中 ${targetHits} 球)</span></div>
+              <div id="feintBanner" class="text-xs text-gold-light mt-1 min-h-[20px]">${statusMsg}</div>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-sky-950/50 border border-sky-400/40 space-y-2 ${stunA ? 'opacity-50 ring-2 ring-rose-500' : ''}">
+              <div class="flex justify-between text-xs font-bold text-sky-200">
+                <span>${state.playerA}</span>
+                <span>${stunA ? '💫 破綻僵直 1s！' : 'A: 真攻 / S: 假動作'}</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="feintAction('A','attack')" class="py-3.5 rounded-xl bg-rose-600/80 hover:bg-rose-500 text-white font-bold text-sm">⚔️ 真實攻擊 (A)</button>
+                <button onclick="feintAction('A','feint')" class="py-3.5 rounded-xl bg-amber-500/80 hover:bg-amber-400 text-abyss font-extrabold text-sm">🎭 假動作 (S)</button>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-amber-950/50 border border-amber-400/40 space-y-2 ${stunB ? 'opacity-50 ring-2 ring-rose-500' : ''}">
+              <div class="flex justify-between text-xs font-bold text-amber-200">
+                <span>${state.playerB}</span>
+                <span>${stunB ? '💫 破綻僵直 1s！' : 'K: 真攻 / L: 假動作'}</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="feintAction('B','attack')" class="py-3.5 rounded-xl bg-rose-600/80 hover:bg-rose-500 text-white font-bold text-sm">⚔️ 真實攻擊 (K)</button>
+                <button onclick="feintAction('B','feint')" class="py-3.5 rounded-xl bg-amber-500/80 hover:bg-amber-400 text-abyss font-extrabold text-sm">🎭 假動作 (L)</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function triggerStun(victim, reason) {
+        if (victim === 'A') {
+          stunA = true;
+          tone(180, 'sawtooth', 0.2, 0.2);
+          renderFeintUi(reason);
+          const t = setTimeout(() => { stunA = false; if (!state.roundEnded) renderFeintUi('僵直解除！'); }, 1000);
+          state.activeTimers.push(t);
+        } else {
+          stunB = true;
+          tone(180, 'sawtooth', 0.2, 0.2);
+          renderFeintUi(reason);
+          const t = setTimeout(() => { stunB = false; if (!state.roundEnded) renderFeintUi('僵直解除！'); }, 1000);
+          state.activeTimers.push(t);
+        }
+      }
+
+      window.feintAction = (actor, type) => {
+        if (state.roundEnded) return;
+        const isA = actor === 'A';
+        if ((isA && stunA) || (!isA && stunB)) return;
+
+        if (type === 'feint') {
+          tone(680, 'triangle', 0.08, 0.16);
+          if (isA) {
+            feintActiveA = true;
+            renderFeintUi(`🎭 ${state.playerA} 做出假動作起手！`);
+            const t = setTimeout(() => { feintActiveA = false; }, 650);
+            state.activeTimers.push(t);
+          } else {
+            feintActiveB = true;
+            renderFeintUi(`🎭 ${state.playerB} 做出假動作起手！`);
+            const t = setTimeout(() => { feintActiveB = false; }, 650);
+            state.activeTimers.push(t);
+          }
+          return;
+        }
+
+        // type === 'attack'
+        // 若對手剛做完假動作，攻擊者容易中假動作陷阱陷入 1 秒僵直；否則命中得分
+        if (isA && feintActiveB) {
+          feintActiveB = false;
+          triggerStun('A', `🪤 ${state.playerA} 中了 ${state.playerB} 假動作陷阱，僵直 1 秒！`);
+          return;
+        }
+        if (!isA && feintActiveA) {
+          feintActiveA = false;
+          triggerStun('B', `🪤 ${state.playerB} 中了 ${state.playerA} 假動作陷阱，僵直 1 秒！`);
+          return;
+        }
+
+        tone(920, 'sine', 0.12, 0.22);
+        if (isA) {
+          scoreA += 1;
+          if (scoreA >= targetHits) finishRound('A', `${state.playerA} 以 ${scoreA} : ${scoreB} 率先擊中 ${targetHits} 次！`);
+          else renderFeintUi(`💥 ${state.playerA} 命中得分！（${scoreA} : ${scoreB}）`);
+        } else {
+          scoreB += 1;
+          if (scoreB >= targetHits) finishRound('B', `${state.playerB} 以 ${scoreB} : ${scoreA} 率先擊中 ${targetHits} 次！`);
+          else renderFeintUi(`💥 ${state.playerB} 命中得分！（${scoreA} : ${scoreB}）`);
+        }
+      };
+
+      bindGameKeys((k) => {
+        if (k === 'a') window.feintAction('A', 'attack');
+        if (k === 's') window.feintAction('A', 'feint');
+        if (k === 'k') window.feintAction('B', 'attack');
+        if (k === 'l') window.feintAction('B', 'feint');
+      });
+    }
+
+    // =========================================================================
+    // 3. 西部牛仔 0.2 秒搶 (Western Cowboy 0.2s Draw)
+    // =========================================================================
+    function runWesternCowboy() {
+      let phase = 'wait'; // 'wait' | 'fire' | 'done'
+      let fireTimestamp = 0;
+
+      const stage = document.getElementById('gameStage');
+      stage.innerHTML = `
+        <div class="space-y-5 text-center">
+          <div id="cowboyStatus" class="py-6 px-4 rounded-2xl bg-abyss/85 border border-gold/40">
+            <div class="text-xs tracking-widest text-gold/80 mb-1">WESTERN STANDOFF</div>
+            <div id="cowboyPrompt" class="font-serifDisplay text-2xl font-extrabold text-gold-light">準備... / READY...</div>
+            <div id="cowboyMsBox" class="text-xs font-mono text-slate-300 mt-2">等待開火信號（2～6 秒隨機）...</div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <button onclick="cowboyDraw('A')" class="py-6 rounded-2xl border-2 border-sky-400/70 bg-sky-950/65 active:bg-sky-800 text-sky-200 font-extrabold text-base">
+              🔫 ${state.playerA}<br><span class="text-xs font-mono opacity-80">(A / Tap)</span>
+            </button>
+            <button onclick="cowboyDraw('B')" class="py-6 rounded-2xl border-2 border-amber-400/70 bg-amber-950/65 active:bg-amber-800 text-amber-200 font-extrabold text-base">
+              🔫 ${state.playerB}<br><span class="text-xs font-mono opacity-80">(L / Tap)</span>
+            </button>
+          </div>
+        </div>
+      `;
+
+      const waitMs = 2000 + Math.random() * 4000;
+      const tid = setTimeout(() => {
+        if (state.roundEnded || phase !== 'wait') return;
+        phase = 'fire';
+        fireTimestamp = performance.now();
+        playGunshot();
+        const promptEl = document.getElementById('cowboyPrompt');
+        const boxEl = document.getElementById('cowboyStatus');
+        if (promptEl) {
+          promptEl.textContent = '🔥 開火 (FIRE!)';
+          promptEl.className = 'font-serifDisplay text-3xl font-extrabold text-rose-400';
+        }
+        if (boxEl) boxEl.classList.add('border-rose-500');
+      }, waitMs);
+      state.activeTimers.push(tid);
+
+      window.cowboyDraw = (side) => {
+        if (state.roundEnded || phase === 'done') return;
+        const other = side === 'A' ? 'B' : 'A';
+        const actorName = side === 'A' ? state.playerA : state.playerB;
+
+        if (phase === 'wait') {
+          phase = 'done';
+          playExplosion();
+          finishRound(other, `🚨 ${actorName} 偷跑犯規！在「開火」出現前提前拔槍！`);
+          return;
+        }
+
+        if (phase === 'fire') {
+          phase = 'done';
+          const rtSec = ((performance.now() - fireTimestamp) / 1000).toFixed(3);
+          const oppSec = (parseFloat(rtSec) + 0.028 + Math.random() * 0.04).toFixed(3);
+          playGunshot();
+          finishRound(side, `⚡ ${actorName} 拔槍反應 ${rtSec}s（快過對手 ${oppSec}s）！`);
+        }
+      };
+
+      bindGameKeys((k) => {
+        if (k === 'a') window.cowboyDraw('A');
+        if (k === 'l') window.cowboyDraw('B');
+      });
+    }
+
+    // =========================================================================
+    // 4. 隱形炸彈傳遞 (Invisible Bomb Pass)
+    // =========================================================================
+    function runInvisibleBomb() {
+      let timeLeft = 8.0 + Math.random() * 7.0; // 8 ~ 15 秒
+      let holder = Math.random() < 0.5 ? 'A' : 'B';
+      let cooldownUntil = 0;
+
+      const stage = document.getElementById('gameStage');
+      function drawBombUi() {
+        const hiddenCountdown = timeLeft <= 2.0;
+        const holderName = holder === 'A' ? state.playerA : state.playerB;
+        stage.innerHTML = `
+          <div class="space-y-4 text-center">
+            <div class="p-5 rounded-2xl bg-abyss/85 border border-gold/40">
+              <div class="text-xs text-slate-400 mb-1">💣 引信倒數（最後 2 秒隱形）</div>
+              <div class="font-mono text-4xl font-extrabold ${hiddenCountdown ? 'text-rose-400' : 'text-gold'}">
+                ${hiddenCountdown ? '??' : timeLeft.toFixed(1) + 's'}
+              </div>
+              <div class="mt-2 text-sm font-bold text-gold-light">
+                持有炸彈：${holderName}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <button onclick="passBomb('A')" class="py-5 rounded-2xl border-2 border-sky-400/70 bg-sky-950/65 active:bg-sky-800 text-sky-200 font-extrabold text-sm">
+                💣 推炸彈 (${state.playerA})<br><span class="text-xs font-mono opacity-80">A / Tap</span>
+              </button>
+              <button onclick="passBomb('B')" class="py-5 rounded-2xl border-2 border-amber-400/70 bg-amber-950/65 active:bg-amber-800 text-amber-200 font-extrabold text-sm">
+                💣 推炸彈 (${state.playerB})<br><span class="text-xs font-mono opacity-80">L / Tap</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }
+
+      drawBombUi();
+
+      window.passBomb = (side) => {
+        if (state.roundEnded) return;
+        if (holder !== side) return;
+        if (performance.now() < cooldownUntil) return;
+
+        holder = side === 'A' ? 'B' : 'A';
+        cooldownUntil = performance.now() + 600; // 0.6 秒冷卻鎖定
+        tone(760, 'triangle', 0.08, 0.18);
+        drawBombUi();
+      };
+
+      const iv = setInterval(() => {
+        if (state.roundEnded) return;
+        timeLeft = Math.max(0, +(timeLeft - 0.1).toFixed(1));
+        if (timeLeft > 2.0) {
+          tone(520, 'sine', 0.03, 0.08);
+        }
+        if (timeLeft <= 0) {
+          playExplosion();
+          const loserName = holder === 'A' ? state.playerA : state.playerB;
+          const winnerSide = holder === 'A' ? 'B' : 'A';
+          finishRound(winnerSide, `💥 炸彈引爆！${loserName} 拿著炸彈迎來歸零！`);
+          return;
+        }
+        drawBombUi();
+      }, 100);
+      state.activeIntervals.push(iv);
+
+      bindGameKeys((k) => {
+        if (k === 'a') window.passBomb('A');
+        if (k === 'l') window.passBomb('B');
+      });
+    }
+
+    // =========================================================================
+    // 5. 懸崖極限煞車 (Cliff Edge Brake)
+    // =========================================================================
+    function runCliffBrake() {
+      // 每位玩家有一次煞車機會：按住加速，放開後慣性滑行停穩；0..100 為懸崖位置（>=100 掉下懸崖）
+      const carA = { pos: 10, holding: false, braked: false, coasting: false, speed: 0, done: false, fell: false, distToCliff: null };
+      const carB = { pos: 10, holding: false, braked: false, coasting: false, speed: 0, done: false, fell: false, distToCliff: null };
+
+      const stage = document.getElementById('gameStage');
+      stage.innerHTML = `
+        <div class="space-y-3">
+          <div class="text-center text-xs text-slate-300">
+            按住加速衝向懸崖，放開後慣性滑行停下（每局 1 次煞車，越靠近懸崖越贏，衝出即負！）
+          </div>
+
+          <!-- 賽道視覺區 -->
+          <div class="relative p-3 rounded-2xl bg-abyss/90 border border-gold/35 space-y-3 overflow-hidden">
+            <div class="absolute right-6 top-0 bottom-0 w-1 bg-rose-500/80 z-10"></div>
+            <div class="absolute right-1 top-1 text-[10px] font-bold text-rose-400 z-20">懸崖</div>
+
+            <div>
+              <div class="flex justify-between text-[11px] text-sky-200 mb-1">
+                <span>${state.playerA}</span>
+                <span id="cliffInfoA">加速中</span>
+              </div>
+              <div class="h-6 bg-deepsea rounded-lg relative overflow-hidden">
+                <div id="carDotA" class="h-6 w-6 rounded-md bg-sky-400 flex items-center justify-center text-xs absolute top-0 transition-none" style="left: 10%">🏎️</div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-[11px] text-amber-200 mb-1">
+                <span>${state.playerB}</span>
+                <span id="cliffInfoB">加速中</span>
+              </div>
+              <div class="h-6 bg-deepsea rounded-lg relative overflow-hidden">
+                <div id="carDotB" class="h-6 w-6 rounded-md bg-amber-400 flex items-center justify-center text-xs absolute top-0 transition-none" style="left: 10%">🏎️</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <button id="brakePadA"
+                    onpointerdown="cliffHold('A', true)" onpointerup="cliffHold('A', false)" onpointerleave="cliffHold('A', false)"
+                    class="py-5 rounded-2xl border-2 border-sky-400/70 bg-sky-950/70 active:bg-sky-700 text-sky-200 font-extrabold text-sm">
+              按住油門 / 放開煞車<br><span class="text-xs opacity-80">${state.playerA} (Hold A)</span>
+            </button>
+            <button id="brakePadB"
+                    onpointerdown="cliffHold('B', true)" onpointerup="cliffHold('B', false)" onpointerleave="cliffHold('B', false)"
+                    class="py-5 rounded-2xl border-2 border-amber-400/70 bg-amber-950/70 active:bg-amber-700 text-amber-200 font-extrabold text-sm">
+              按住油門 / 放開煞車<br><span class="text-xs opacity-80">${state.playerB} (Hold L)</span>
+            </button>
+          </div>
+        </div>
+      `;
+
+      window.cliffHold = (side, isDown) => {
+        if (state.roundEnded) return;
+        const c = side === 'A' ? carA : carB;
+        if (c.done || c.braked) return;
+
+        if (isDown) {
+          c.holding = true;
+          c.speed = Math.max(c.speed, 0.55);
+        } else if (c.holding) {
+          // 放開按鍵：啟動唯一一次煞車慣性滑行
+          c.holding = false;
+          c.braked = true;
+          c.coasting = true;
+          tone(440, 'triangle', 0.08, 0.14);
+        }
+      };
+
+      let lastT = performance.now();
+      function stepCliff(now) {
+        if (state.roundEnded) return;
+        const dt = Math.min(0.05, (now - lastT) / 16.67);
+        lastT = now;
+
+        [carA, carB].forEach((c, idx) => {
+          const side = idx === 0 ? 'A' : 'B';
+          const infoEl = document.getElementById(`cliffInfo${side}`);
+          const dotEl = document.getElementById(`carDot${side}`);
+
+          if (!c.done) {
+            if (c.holding) {
+              c.speed = Math.min(1.65, c.speed + 0.035 * dt);
+              c.pos += c.speed * dt;
+              if (infoEl) infoEl.textContent = '🔥 衝刺中（放開煞車！）';
+            } else if (c.coasting) {
+              c.pos += c.speed * dt;
+              c.speed *= Math.pow(0.93, dt);
+              if (infoEl) infoEl.textContent = '🛑 慣性滑行中...';
+              if (c.speed < 0.04) {
+                c.coasting = false;
+                c.done = true;
+                c.distToCliff = Math.max(0.1, +((88 - c.pos) * 0.12)).toFixed(1);
+                if (infoEl) infoEl.textContent = `距懸崖 ${c.distToCliff} cm`;
+              }
+            }
+
+            if (c.pos >= 88) {
+              c.pos = 96;
+              c.done = true;
+              c.fell = true;
+              playExplosion();
+              if (infoEl) infoEl.textContent = '💥 衝出懸崖！';
+            }
+          }
+
+          if (dotEl) dotEl.style.left = `${Math.min(94, Math.max(2, c.pos))}%`;
+        });
+
+        // 判定勝負：只要有一方衝出懸崖，另一方即勝；若雙方都停穩，比誰更靠近懸崖
+        if (carA.fell && !carB.fell) {
+          finishRound('B', `${state.playerA} 衝出懸崖掉入深淵，${state.playerB} 穩操勝券！`);
+          return;
+        }
+        if (carB.fell && !carA.fell) {
+          finishRound('A', `${state.playerB} 衝出懸崖掉入深淵，${state.playerA} 穩操勝券！`);
+          return;
+        }
+        if (carA.fell && carB.fell) {
+          finishRound('A', `雙雙衝出懸崖，由 ${state.playerA} 驚險拿下本局！`);
+          return;
+        }
+        if (carA.done && carB.done) {
+          const dA = parseFloat(carA.distToCliff);
+          const dB = parseFloat(carB.distToCliff);
+          if (dA <= dB) {
+            finishRound('A', `${state.playerA} 距懸崖 ${dA} cm 勝過 ${state.playerB}（${dB} cm）！`);
+          } else {
+            finishRound('B', `${state.playerB} 距懸崖 ${dB} cm 勝過 ${state.playerA}（${dA} cm）！`);
+          }
+          return;
+        }
+
+        state.activeRaf = requestAnimationFrame(stepCliff);
+      }
+
+      state.activeRaf = requestAnimationFrame(stepCliff);
+
+      bindGameKeys(
+        (k) => {
+          if (k === 'a') window.cliffHold('A', true);
+          if (k === 'l') window.cliffHold('B', true);
+        },
+        (k) => {
+          if (k === 'a') window.cliffHold('A', false);
+          if (k === 'l') window.cliffHold('B', false);
+        }
+      );
+    }
+
+    // 初始化
+    window.addEventListener('DOMContentLoaded', () => {
+      setLanguage('tc');
+      renderGameSelectGrid();
+    });
+  </script>
+</body>
+</html>
+"""
+
+with open("aquaparty04.html", "w", encoding="utf-8") as f:
+    f.write(html_code)
+
+print("Generated aquaparty04.html successfully.")
